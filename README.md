@@ -114,7 +114,7 @@ Suggestions, feedback, and improvements are always welcome!
 
 **Krish**
 
-- GitHub: [@YOUR_USERNAME](https://github.com/YOUR_USERNAME)
+- GitHub: [krishbhushancg](https://github.com/krishbhushancg)
 
 ---
 
